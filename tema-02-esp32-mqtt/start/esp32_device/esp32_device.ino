@@ -276,7 +276,7 @@ void command_received(const char* text) {
 void setup() {
 
     Serial.begin(115200);
-    Serial.setTxTimeoutMs(0);
+   
 
     uint32_t t = millis();
 

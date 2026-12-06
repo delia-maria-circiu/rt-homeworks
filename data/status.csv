@@ -1,0 +1,3 @@
+deviceId;timestamp;text
+esp32-f77070;1795451645082;OK STATUS interval=2000 threshold=45.00
+esp32-f77070;1795451663515;OK SET_INTERVAL 1000
